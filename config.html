@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>bheRead</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <aside>
+        <nav>
+            <ul>
+                <!-- Parte de cima -->
+                <li><a href="inicio.html">Inicio</a></li>
+                <!-- meio -->
+                <li><a href="#pesquisar">Pesquisar</a></li>
+                <li><a href="#biblioteca">Biblioteca</a></li>
+                <li><a href="#Area_postagem">Publicar</a></li>
+                <!-- roda pé -->
+                <li><a href="#perfil">Perfil</a></li>
+                <li><a href="config.html">Configuração</a></li>
+            </ul>
+        </nav>
+    </aside>
+    
+<main>
+  <h1>Configurações</h1>
+
+  <section>
+    <h2>Aparência</h2>
+    <label for="theme-select">Tema</label>
+    <select id="theme-select">
+      <option value="dark">Escuro</option>
+      <option value="light">Claro</option>
+      <option value="high-contrast">Alto Contraste</option>
+    </select>
+  </section>
+
+  <section>
+    <h2>Leitura</h2>
+    <label for="reading-direction">Sentido</label>
+    <select id="reading-direction">
+      <option value="rtl">Mangá (direita para esquerda)</option>
+      <option value="ltr">Ocidental (esquerda para direita)</option>
+    </select>
+  </section>
+
+  <section>
+    <h2>Dados do navegador</h2>
+    <button type="button" id="reset-settings">Resetar preferências</button>
+  </section>
+</main>
+</body>
+</html>

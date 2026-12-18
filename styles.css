@@ -1,0 +1,71 @@
+/* Tema padrão (escuro) */
+:root,
+[data-theme="dark"] {
+--bg: #121212;
+--surface: #1e1e1e;
+--text: #f1f1f1;
+--muted: #555555;
+--border: #d4d4d8;
+--accent: #c81e1e;
+}
+
+/* Tema de alto contraste (acessibilidade) */
+[data-theme="high-contrast"] {
+  --bg: #000000;
+  --surface: #000000;
+  --text: #ffffff;
+  --muted: #ffff00;
+  --border: #ffffff;
+  --accent: #00ffff;
+}
+
+/* Tema claro */
+[data-theme="light"] {
+  --bg: #ffffff;
+  --surface: #f4f4f6;
+  --text: #141414;
+  --muted: #555555;
+  --border: #d4d4d8;
+  --accent: #c81e1e;
+}
+
+/* ============================================ Configuração da pagina ================================================*/
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    background-color: var(--bg);
+    color: var(--text);
+}
+
+aside {
+    width: 220px;
+    padding: 20px;
+    border-right: 1px solid var(--surface);
+}
+
+aside ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+aside a {
+     text-decoration: none;
+     color: inherit;
+}
+
+aside a:hover,
+aside a:focus-visible {
+    color: var(--accent);
+}
+
+main {
+    flex: 1;
+    padding: 20px;
+}
